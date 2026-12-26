@@ -494,6 +494,7 @@ footer{margin-top:80px;border-top:1px solid var(--edge);background:var(--paper-2
   <!-- JavaScriptを実行しないクローラー・ブラウザ向けの静的フォールバック一覧。
        見た目には表示されず（.sr-fallback）、上のJS版グリッドと内容が重複します。 -->
   <ul class="sr-fallback">
+    <li><a href="https://gijutsu-taiken.web.app/guide.html">技術科 体験ゲーム（先生用ガイド）</a> — 技術分野の4つの内容を、絵とアニメーション、ためして考える問題で学ぶ28ゲーム・84ステージ。先生用ガイドで、授業のなやみや単元からゲームを選べる。</li>
     <li><a href="https://kt-1127.github.io/Creating-tests/">技術科テスト作成</a> — 単元と条件を選ぶと、図の入った中学校技術科のテストができる先生用アプリ。印刷・Word・Googleフォームに対応。</li>
     <li><a href="https://kt-1127.github.io/Virtual-Measurement-and-Control-Lab/">バーチャル計測制御ラボ</a> — ブロックでプログラムを作り、3Dの仮想空間でロボットカーや部屋のセンサーを動かして計測と制御を学べる。インストール不要。</li>
     <li><a href="https://kt-1127.github.io/Virtual-Energy-City/">エネルギーシティ</a> — 町長になって町の電気をまかされる学習ゲーム。1時間ごとの電気のしくみをグラフと表で学び、日本全体のエネルギーミックスを考える。</li>
@@ -575,6 +576,12 @@ footer{margin-top:80px;border-top:1px solid var(--edge);background:var(--paper-2
    構造は id / t / subj / tags / d / url / external / previews のまま
    ============================================================ */
 const TOOLS = [
+  { id:"gijutsu-taiken", t:"技術科 体験ゲーム", subj:"技術",
+    tags:["技術分野4内容","アニメーション","ためして考える","音声説明","ふりがな","先生用ガイド"],
+    d:"中学校 技術分野の4つの内容（材料と加工・生物育成・エネルギー変換・情報）を、絵とアニメーション、ためして考える問題で学ぶ28ゲーム・84ステージ。先生用ガイドで、授業のなやみや単元からゲームを選べます。チャッピーの音声説明・ふりがな・学習レポートPDFつき。記録は端末の中だけ。",
+    url:"https://gijutsu-taiken.web.app/guide.html", external:true,
+    previews:["技術科体験ゲーム/top2.png"] },
+
   { id:"creating-tests", t:"技術科テスト作成", subj:"技術",
     tags:["テスト作成","定期テスト","Googleフォーム","観点別評価","先生用","技術分野4内容"],
     d:"単元と条件を選ぶと、図の入った中学校技術科のテストができるアプリ。問題も解答も先生が直せて、問題用紙・解答用紙・模範解答の印刷、Word保存、Googleフォーム作成に対応。紙のテストの採点と観点別の集計もできます。生成AIは使っていません。",
